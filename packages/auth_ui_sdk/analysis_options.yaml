@@ -1,0 +1,11 @@
+analyzer:
+  exclude:
+    - build/**
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    public_member_api_docs: false
+    prefer_single_quotes: true
+    always_declare_return_types: true
+    avoid_print: true
